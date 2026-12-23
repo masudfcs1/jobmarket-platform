@@ -97,8 +97,8 @@ export default function LoginPage() {
       setError(
         msg.toLowerCase().includes('failed to fetch')
           ? isBn
-            ? 'API সার্ভারের সাথে সংযোগ করা যাচ্ছে না। অনুগ্রহ করে backend-nestjs (port 5000) এবং PostgreSQL চালু আছে কিনা দেখুন।'
-            : 'Cannot reach the API server. Make sure backend-nestjs (port 5000) and PostgreSQL are running.'
+            ? 'API সার্ভারের সাথে সংযোগ করা যাচ্ছে না। অনুগ্রহ করে backend-nestjs (port 5001) এবং PostgreSQL চালু আছে কিনা দেখুন।'
+            : 'Cannot reach the API server. Make sure backend-nestjs (port 5001) and PostgreSQL are running.'
           : msg,
       );
     } finally {

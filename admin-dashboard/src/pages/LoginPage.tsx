@@ -90,7 +90,7 @@ export function LoginPage() {
       const msg = err instanceof Error ? err.message : 'Login failed';
       setError(
         msg.toLowerCase().includes('failed to fetch')
-          ? 'Cannot reach the API server. Make sure backend-nestjs and PostgreSQL are running on port 5000.'
+          ? 'Cannot reach the API server. Make sure backend-nestjs and PostgreSQL are running on port 5001.'
           : msg,
       );
     } finally {

@@ -57,7 +57,7 @@ export function OverviewPage() {
   if (error) {
     return (
       <div className="rounded-2xl border border-amber-200 bg-amber-50 p-6 text-sm text-amber-800 dark:border-amber-900 dark:bg-amber-950/40 dark:text-amber-300">
-        {error} — Ensure the NestJS backend is running at <code>http://localhost:5000</code> and PostgreSQL is seeded.
+        {error} — Ensure the NestJS backend is running at <code>http://localhost:5001</code> and PostgreSQL is seeded.
       </div>
     );
   }
