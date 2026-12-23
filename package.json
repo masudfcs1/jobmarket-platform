@@ -1,0 +1,32 @@
+{
+  "name": "live-mcq-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live MCQ & Competitive Exam Preparation Platform for Bangladesh — Turborepo Monorepo",
+  "packageManager": "npm@10.9.0",
+  "workspaces": [
+    "packages/*",
+    "backend-nestjs",
+    "admin-dashboard",
+    "client-site"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:backend": "turbo run start:dev --filter=enterprise-api",
+    "dev:client": "turbo run dev --filter=live-mcq-client",
+    "dev:admin": "turbo run dev --filter=live-mcq-admin",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:generate": "npm run prisma:generate --workspace=backend-nestjs",
+    "db:migrate": "npm run prisma:migrate:dev --workspace=backend-nestjs",
+    "db:seed": "npm run prisma:seed --workspace=backend-nestjs",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "postcss": "^8.5.3",
+    "turbo": "^2.5.4",
+    "typescript": "^5.9.3"
+  }
+}
