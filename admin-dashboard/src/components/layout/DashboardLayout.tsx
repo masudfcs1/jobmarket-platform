@@ -65,11 +65,17 @@ export function DashboardLayout() {
       >
         <div className="flex h-16 items-center justify-between border-b border-slate-200 px-5 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-teal-600 font-black text-white shadow-sm">
-              LM
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500 via-emerald-600 to-teal-800 shadow-sm">
+              <svg viewBox="0 0 32 32" className="h-5 w-5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M11 10V8.5C11 7.12 12.12 6 13.5 6H18.5C19.88 6 21 7.12 21 8.5V10" stroke="white" strokeWidth="2.3" strokeLinecap="round" />
+                <rect x="5" y="10" width="22" height="16" rx="4" stroke="white" strokeWidth="2.3" />
+                <path d="M11 18.2L14.3 21.5L21.2 14.6" stroke="#FDE68A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </div>
             <div>
-              <p className="text-sm font-bold leading-tight text-slate-900 dark:text-white">Live MCQ</p>
+              <p className="text-sm font-bold leading-tight text-slate-900 dark:text-white">
+                Job <span className="text-teal-600">Market</span>
+              </p>
               <p className="text-[11px] font-medium text-teal-600 dark:text-teal-400">Admin Command</p>
             </div>
           </div>

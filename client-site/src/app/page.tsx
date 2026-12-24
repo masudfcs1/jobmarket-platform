@@ -176,7 +176,7 @@ export default function LandingPage() {
             <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-white">
               {isBn ? (
                 <>
-                  লাইভ এমসিকিউ — <span className="text-teal-600">বিসিএস, ব্যাংক ও সরকারি চাকরির</span> সেরা প্রস্তুতি
+                  জব মার্কেট — <span className="text-teal-600">বিসিএস, ব্যাংক ও সরকারি চাকরির</span> সেরা প্রস্তুতি
                 </>
               ) : (
                 <>
@@ -660,7 +660,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="mb-12 max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-widest text-teal-400">
-              {isBn ? 'কেন শীর্ষ প্রার্থীরা লাইভ এমসিকিউ বেছে নেন' : 'Why Top Candidates Choose Live MCQ'}
+              {isBn ? 'কেন শীর্ষ প্রার্থীরা জব মার্কেট বেছে নেন' : 'Why Top Candidates Choose Job Market'}
             </p>
             <h2 className="mt-2 text-3xl font-extrabold">
               {isBn ? 'নির্ভুলতা, গতি ও স্বচ্ছতার জন্য নির্মিত' : 'Built for Accuracy, Speed & Exam Integrity'}

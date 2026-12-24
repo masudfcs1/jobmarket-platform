@@ -661,7 +661,7 @@ export const FALLBACK_PLANS: FallbackPlan[] = [
 export const FALLBACK_FAQS: FallbackFaq[] = [
   {
     id: 'faq-1',
-    titleEn: 'How does negative marking work in Live MCQ exams?',
+    titleEn: 'How does negative marking work in Job Market exams?',
     titleBn: 'লাইভ এমসিকিউ পরীক্ষায় নেগেটিভ মার্কিং কীভাবে কাজ করে?',
     bodyEn: 'Each exam follows the official real-exam rule — for example, BCS Preliminary deducts 0.50 marks per wrong answer while Bank, Primary, and NTRCA exams deduct 0.25 marks. All scoring is calculated securely on the server.',
     bodyBn: 'প্রতিটি পরীক্ষা আসল পরীক্ষার নিয়ম অনুসরণ করে — যেমন বিসিএস প্রিলিমিনারিতে প্রতিটি ভুল উত্তরে ০.৫০ নম্বর এবং ব্যাংক, প্রাথমিক ও এনটিআরসিএ পরীক্ষায় ০.২৫ নম্বর কাটা হয়।',

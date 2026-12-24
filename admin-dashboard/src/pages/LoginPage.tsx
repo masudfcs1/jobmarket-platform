@@ -124,12 +124,16 @@ export function LoginPage() {
         <div className="flex flex-col justify-between p-7 sm:p-10 lg:col-span-5">
           <div>
             <div className="mb-8 flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-700 text-lg font-black text-white shadow-lg shadow-teal-600/30">
-                LM
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-500 via-emerald-600 to-teal-800 shadow-lg shadow-teal-600/30">
+                <svg viewBox="0 0 32 32" className="h-6 w-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M11 10V8.5C11 7.12 12.12 6 13.5 6H18.5C19.88 6 21 7.12 21 8.5V10" stroke="white" strokeWidth="2.3" strokeLinecap="round" />
+                  <rect x="5" y="10" width="22" height="16" rx="4" stroke="white" strokeWidth="2.3" />
+                  <path d="M11 18.2L14.3 21.5L21.2 14.6" stroke="#FDE68A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
               </div>
               <div>
                 <h1 className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-                  Live MCQ Admin
+                  Job <span className="text-teal-600">Market</span> Admin
                 </h1>
                 <p className="text-xs font-medium text-slate-500">
                   Enterprise Operations Command Center

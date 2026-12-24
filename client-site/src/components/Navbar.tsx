@@ -1,5 +1,6 @@
 'use client';
 
+import { BrandLogo } from '@/components/BrandLogo';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -38,19 +39,7 @@ export function Navbar() {
   return (
     <header className="no-print sticky top-0 z-40 border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-slate-800/80 dark:bg-slate-950/85">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-teal-500 to-emerald-700 font-black text-white shadow-md shadow-teal-600/25">
-            LM
-          </div>
-          <div>
-            <span className="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">
-              Live <span className="text-teal-600">MCQ</span>
-            </span>
-            <span className="hidden text-[10px] font-bold uppercase tracking-widest text-slate-400 sm:block">
-              Bangladesh
-            </span>
-          </div>
-        </Link>
+        <BrandLogo />
 
         <nav className="hidden items-center gap-1 lg:flex">
           {LINKS.map((l) => {

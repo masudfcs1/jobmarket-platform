@@ -13,7 +13,7 @@ const hind = Hind_Siliguri({
 });
 
 export const metadata: Metadata = {
-  title: 'Live MCQ — Bangladesh Competitive Exam Preparation Platform',
+  title: 'Job Market — Bangladesh Job & Competitive Exam Preparation Platform',
   description:
     'Prepare for BCS, Bank, Primary Teacher, NTRCA, Bar Council, BJS, Railway & Govt Jobs with live exams, 2017–2026 archives, AI tutor & verified attendance cards.',
 };

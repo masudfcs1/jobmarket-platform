@@ -133,7 +133,7 @@ export default function LoginPage() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-bold text-teal-700 dark:border-teal-800/70 dark:bg-teal-950/60 dark:text-teal-300">
               <Sparkles className="h-3.5 w-3.5" />
-              {isBn ? 'লাইভ এমসিকিউ বাংলাদেশ' : 'Live MCQ Bangladesh'}
+              {isBn ? 'জব মার্কেট বাংলাদেশ' : 'Job Market Bangladesh'}
             </div>
 
             <h1 className="mt-4 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
