@@ -146,4 +146,4 @@ npm run dev
 
 ## License
 
-Private / Proprietary — © 2026 Live MCQ Bangladesh (`jobmarket-platform`).
+Private / Proprietary — © 2026 Live MCQ Bangladesh (`jobmarket-platform`)....
