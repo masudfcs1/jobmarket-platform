@@ -7,7 +7,7 @@
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2016-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![TypeScript](https://img.shields.io/badge/Language-TypeScript%20Strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-A full-stack **Turborepo monorepo** for Bangladesh's job & competitive exam preparation ecosystem (**BCS, Bank Recruitment, Primary Teacher, NTRCA, 9th–20th Grade Govt Jobs, Bar Council, BJS, Railway, and University Admission**).
+A full-stack **Turborepo monorepo** for Bangladesh's job & competitive exam preparation ecosystem (**BCS, Bank Recruitment, Primary Teacher, NTRCA, 9th–20th Grade Govt Jobs, Bar Council, BJS, Railway, and University Admission**)...
 
 ---
 
